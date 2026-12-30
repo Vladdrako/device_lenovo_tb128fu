@@ -7,6 +7,10 @@
     <bool name="def_auto_time">true</bool>
     <bool name="def_auto_time_zone">true</bool>
 
+    <!-- Manual brightness by default: the auto-brightness curve drops to its
+         3.5 nit floor below 10 lux, which overrides def_screen_brightness. -->
+    <bool name="def_screen_brightness_automatic_mode">false</bool>
+
     <!-- REMOVED: def_window_blurs_disabled
          This name does not exist in the installed SettingsProvider.apk
          (verified with aapt2 dump resources: 146 names dumped, this one
